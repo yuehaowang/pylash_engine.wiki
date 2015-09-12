@@ -1,0 +1,62 @@
+# Import Modules
+
+To show a text, we need `TextField` class. First, copy pylash directory in pylash_engine directory to your project directory. Then input these codes to import the necessary modules:
+
+```python
+from pylash.util import init, addChild
+from pylash.text import TextField
+```
+
+
+# How to Use TextField
+
+Read these codes to have a first impression of `TextField`:
+
+```python
+txt = TextField()
+# set the content of the text field
+txt.text = "Hello World"
+# set color of text
+txt.textColor = "red"
+# set position
+txt.x = 50
+txt.y = 100
+# add text field into display list
+addChild(txt)
+```
+
+Notice `addChild` function, this is a function used for putting a display object into display list in order to  display the display object.
+
+
+# Initialize the Window
+
+If you run the codes I give above, nothing will be showed, because you need to initialize the window first using `init` function:
+
+```python
+# parameters: refresh speed, window title, window width, window height, callback
+init(30, "Hello World", 800, 600, main)
+```
+
+The refresh speed in parameters decide the fluency of the game. And callback will be called after initializing the window, in fact, callback is the entrance of the porgram. 
+
+
+# All Codes
+
+```python
+from pylash.util import init, addChild
+from pylash.text import TextField
+
+def main():
+	txt = TextField()
+	# set the content of the text field
+	txt.text = "Hello World"
+	# set color of text
+	txt.textColor = "red"
+	# set position
+	txt.x = 50
+	txt.y = 100
+	# add text field into display list
+	addChild(txt)
+
+init(30, "Hello World", 800, 600, main)
+```
