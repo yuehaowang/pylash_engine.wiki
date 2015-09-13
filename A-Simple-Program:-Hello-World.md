@@ -3,7 +3,7 @@
 To show a text, we need `TextField` class. First, copy 'pylash' directory in 'pylash_engine' directory gotten by downloading and unzipping to your project directory. Second, create a `.py` file. Then input these codes in the `.py` file to import the necessary modules:
 
 ```python
-from pylash.util import init, addChild
+from pylash.utils import init, addChild
 from pylash.text import TextField
 ```
 
@@ -45,7 +45,7 @@ The `refreshing speed` in parameters decides fluency of the game. And `callback`
 See:
 
 ```python
-from pylash.util import init, addChild
+from pylash.utils import init, addChild
 from pylash.text import TextField
 
 def main():
