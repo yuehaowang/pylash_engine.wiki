@@ -41,6 +41,7 @@ The `refreshing speed` in parameters decides fluency of the game. And `callback`
 
 
 # All Codes
+
 See:
 
 ```python
