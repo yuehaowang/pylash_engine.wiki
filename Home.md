@@ -1,4 +1,4 @@
-Some tutorials about `pylash` will be found here.
+Some tutorials about `pylash` may be found here.
 
 ## Get Started
 - [Overview of Pylash](https://github.com/yuehaowang/pylash_engine/wiki/Overview-of-Pylash)
