@@ -21,6 +21,8 @@ txt.textColor = "red"
 # set position
 txt.x = 50
 txt.y = 100
+# set size
+txt.size = 50
 # add text field into display list
 addChild(txt)
 ```
@@ -57,9 +59,14 @@ def main():
 	# set position
 	txt.x = 50
 	txt.y = 100
+	# set size
+	txt.size = 50
 	# add text field into display list
 	addChild(txt)
 
 # parameters: refreshing speed, window title, window width, window height, callback
 init(30, "Hello World", 800, 600, main)
 ```
+
+Result:
+![Image 1](http://images.cnblogs.com/cnblogs_com/yorhom/731449/o_demo_of_hello_world.png)
