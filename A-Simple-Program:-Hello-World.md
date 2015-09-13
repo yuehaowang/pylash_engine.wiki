@@ -60,6 +60,6 @@ def main():
 	# add text field into display list
 	addChild(txt)
 
-# parameters: refresh speed, window title, window width, window height, callback
+# parameters: refreshing speed, window title, window width, window height, callback
 init(30, "Hello World", 800, 600, main)
 ```
