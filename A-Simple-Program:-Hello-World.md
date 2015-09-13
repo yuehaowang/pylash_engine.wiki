@@ -44,7 +44,7 @@ The `refreshing speed` in parameters decides fluency of the game. And `callback`
 
 # All Codes
 
-See:
+**Codes:**
 
 ```python
 from pylash.utils import init, addChild
@@ -68,5 +68,6 @@ def main():
 init(30, "Hello World", 800, 600, main)
 ```
 
-Result:
+**Result:**
+
 ![Image 1](http://images.cnblogs.com/cnblogs_com/yorhom/731449/o_demo_of_hello_world.png)
