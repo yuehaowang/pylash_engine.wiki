@@ -42,3 +42,4 @@ For `pylash` is based on `Python3` and `PyQt4`, you need to install them first.
 - **events:** The `events` module contains basic classes about event.
 - **text:** A module with some classes about text.
 - **system:** A module with some complex but useful classes and functions.
+- **ui:** A module with some simple widgets of user interface.
