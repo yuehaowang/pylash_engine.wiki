@@ -93,7 +93,7 @@ def main():
 	bmp.rotation = -20
 	bmp.alpha = 0.8
 
-init(30, "Hello World", 800, 600, main)
+init(30, "Display An Image", 800, 600, main)
 ```
 
 **Result:**
