@@ -7,14 +7,14 @@ In a game, there are many characters, scenes and buttons. Scenes are at the bott
 
 If we want to achieve this effect, we must use `Sprite` to create different layers. So a `Sprite` object is like a layer. 
 
-The codes about `Sprite` are:
+The code about `Sprite` are:
 
 ```python
 layer = Sprite()
 addChild(layer)
 ```
 
-Anything cannot be seen if you run these codes. In fact, Sprite is not visual. If you add some display objects into a 'Sprite' object, these display objects will be displayed as usual. In `Sprite`, there is a display list. Display objects will be put into the list by using `addChild` method:
+Anything cannot be seen if you run these code. In fact, Sprite is not visual. If you add some display objects into a 'Sprite' object, these display objects will be displayed as usual. In `Sprite`, there is a display list. Display objects will be put into the list by using `addChild` method:
 
 ```python
 txt = TextField()
@@ -27,7 +27,7 @@ If you set styles of a `Sprite` object, the children in the object will change t
 
 # Mouse Event
 
-`Bitmap` and `TextField` objects cannot be added mouse event, but `Sprite` can be added. To use mouse event, write these codes:
+`Bitmap` and `TextField` objects cannot be added mouse event, but `Sprite` can be added. To use mouse event, write these code:
 
 ```python
 # mouse down event
@@ -42,9 +42,9 @@ layer.addEventListener(MouseEvent.MOUSE_MOVE, onMouseMove)
 We are not familiar with `addEventListener` functions which we missed in [Load and Display An Image](https://github.com/yuehaowang/pylash_engine/wiki/Load-and-Display-An-Image). The `callback` of `addEventListener` will be called if the event is dispatched and it must accept a parameter which saved some data in the event.
 
 
-# All Codes
+# All Code
 
-**Codes:**
+**Code:**
 
 ```python
 from pylash.utils import init, addChild
