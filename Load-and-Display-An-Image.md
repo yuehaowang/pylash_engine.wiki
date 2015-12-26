@@ -10,7 +10,7 @@ from pylash.display import Bitmap, Loader, BitmapData
 
 # Usage of Loader
 
-See codes first:
+See code first:
 
 ```python
 loader = Loader()
@@ -31,7 +31,7 @@ def listener(e):
 loader.addEventListener(Event.COMPLETE, listener)
 ```
 
-`Event` class is used in the codes above. We need to import it from `events` module:
+`Event` class is used in the code above. We need to import it from `events` module:
 
 ```python
 from pylash.events import Event
@@ -42,7 +42,7 @@ from pylash.events import Event
 
 # BitmapData Class
 
-`BitmapData` class is like a container of the image data you loaded. See codes:
+`BitmapData` class is like a container of the image data you loaded. See code:
 
 ```python
 bmpd = BitmapData(loader.content)
@@ -55,14 +55,14 @@ bmpd = BitmapData(loader.content)
 
 # Bitmap Class
 
-A instance of `Bitmap` is a display object which can be pushed into display list in order to be displayed. See codes:
+A instance of `Bitmap` is a display object which can be pushed into display list in order to be displayed. See code:
 
 ```python
 bmp = Bitmap(bmpd)
 addChild(bmp)
 ```
 
-As the codes in "Hello World" demo, before a display object is created, we use `addChild` function to push it into display list. And some styles of display objects can be set in `Bitmap` as well:
+As the code in "Hello World" demo, before a display object is created, we use `addChild` function to push it into display list. And some styles of display objects can be set in `Bitmap` as well:
 
 ```python
 bmp.x = 80
@@ -72,9 +72,9 @@ bmp.alpha = 0.8
 ```
 
 
-# All Codes
+# All Code
 
-**Codes:**
+**Code:**
 
 ```python
 from pylash.utils import init, addChild
