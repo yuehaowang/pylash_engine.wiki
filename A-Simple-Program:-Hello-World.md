@@ -1,6 +1,6 @@
 # Import Modules
 
-To show a text, we need `TextField` class. First, copy 'pylash' directory in 'pylash_engine' directory gotten by downloading and unzipping to your project directory. Second, create a `.py` file. Then input this code in the `.py` file to import the necessary modules:
+To show a text, we need `TextField` class. First, copy 'pylash' directory in 'pylash_engine' directory gotten by downloading and unzipping to your project directory. Second, create a `.py` file. Then input these code in the `.py` file to import the necessary modules:
 
 ```python
 from pylash.utils import init, addChild
@@ -10,7 +10,7 @@ from pylash.text import TextField
 
 # How to Use TextField
 
-Read this code to have a first impression of `TextField`:
+Read these code to have a first impression of `TextField`:
 
 ```python
 txt = TextField()
