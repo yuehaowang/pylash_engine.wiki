@@ -41,7 +41,7 @@ See the result of the code above:
 
 # Draw More Shapes
 
-Run this code:
+Run these code:
 
 ```python
 from pylash.utils import init, addChild
