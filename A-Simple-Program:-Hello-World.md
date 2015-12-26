@@ -1,6 +1,6 @@
 # Import Modules
 
-To show a text, we need `TextField` class. First, copy 'pylash' directory in 'pylash_engine' directory gotten by downloading and unzipping to your project directory. Second, create a `.py` file. Then input these codes in the `.py` file to import the necessary modules:
+To show a text, we need `TextField` class. First, copy 'pylash' directory in 'pylash_engine' directory gotten by downloading and unzipping to your project directory. Second, create a `.py` file. Then input this code in the `.py` file to import the necessary modules:
 
 ```python
 from pylash.utils import init, addChild
@@ -10,7 +10,7 @@ from pylash.text import TextField
 
 # How to Use TextField
 
-Read these codes to have a first impression of `TextField`:
+Read this code to have a first impression of `TextField`:
 
 ```python
 txt = TextField()
@@ -32,7 +32,7 @@ Notice `addChild` function, this is a function used for putting a display object
 
 # Initialize the Window
 
-If you run the codes I gave above, nothing will be showed, because you need to initialize the window first using `init` function:
+If you run the code I gave above, nothing will be showed, because you need to initialize the window first using `init` function:
 
 ```python
 # parameters: refreshing speed, window title, window width, window height, callback
@@ -42,9 +42,9 @@ init(30, "Hello World", 800, 600, main)
 The `refreshing speed` in parameters decides fluency of the game. And `callback` will be called after the window has been initialized, in fact, callback is the entrance of the porgram. 
 
 
-# All Codes
+# All Code
 
-**Codes:**
+**Code:**
 
 ```python
 from pylash.utils import init, addChild
