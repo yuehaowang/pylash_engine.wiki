@@ -14,7 +14,7 @@ layer = Sprite()
 addChild(layer)
 ```
 
-Anything cannot be seen if you run these code. In fact, Sprite is not visual. If you add some display objects into a 'Sprite' object, these display objects will be displayed as usual. In `Sprite`, there is a display list. Display objects will be put into the list by using `addChild` method:
+Anything cannot be seen if you run the code. In fact, Sprite is not visual. If you add some display objects into a 'Sprite' object, these display objects will be displayed as usual. In `Sprite`, there is a display list. Display objects will be put into the list by using `addChild` method:
 
 ```python
 txt = TextField()
@@ -27,7 +27,7 @@ If you set styles of a `Sprite` object, the children in the object will change t
 
 # Mouse Event
 
-`Bitmap` and `TextField` objects cannot be added mouse event, but `Sprite` can be added. To use mouse event, write these code:
+`Bitmap` and `TextField` objects cannot be added mouse event, but `Sprite` can be added. To use mouse event, write the code:
 
 ```python
 # mouse down event
