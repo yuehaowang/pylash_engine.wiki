@@ -22,7 +22,7 @@ txt.text = "Test"
 layer.addChild(txt)
 ```
 
-If you set styles of a `Sprite` object, the children in the object will change their styles too. Changes are relative: if a children object's `x` property is 40 and the parent `Sprite` object's `x` property is 100, the position in the x direction you see is 140.
+If you set styles of a `Sprite` object, the children in the object will change their styles too. Changes are relative: if a child object's `x` property is 40 and the parent `Sprite` object's `x` property is 100, the position in the x direction you see is 140.
 
 
 # Mouse Event
