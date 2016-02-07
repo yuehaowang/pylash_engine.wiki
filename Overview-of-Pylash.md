@@ -44,3 +44,5 @@ For `pylash` is based on `Python3` and `PyQt4`, you need to install them first.
 - **system:** A module with some complex but useful classes and functions.
 - **ui:** A module with some simple widgets of user interface.
 - **transitions:** Provide some classes for creating easing animation.
+- **geom:** Provide some classes about geometry, such as `Point` and `Rectangle`.
+- **net:** Some classes which is related to Network are in this module.
