@@ -32,7 +32,7 @@ git clone git@github.com:yuehaowang/pylash_engine.git
 [https://riverbankcomputing.com/software/pyqt/intro](https://riverbankcomputing.com/software/pyqt/intro)
 
 
-# Pylash Modules
+# Pylash模块
 
 `Pylash`包有了一些功能不同的模块。 这里是关于它们的简介：
 
