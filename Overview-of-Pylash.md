@@ -9,7 +9,7 @@
 
 Input this command in `Git Bash` to clone `pylash`:
 
-```
+```bash
 git clone git@github.com:yuehaowang/pylash_engine.git
 ```
 
