@@ -10,7 +10,7 @@ Some tutorials about `pylash` may be found here.
 
 ---
 
-## Actual Combat
+## Drills
 ### 中文
 - [Python开发接水果小游戏](http://blog.csdn.net/yorhomwang/article/details/50879487)
 
