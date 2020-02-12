@@ -1,6 +1,6 @@
 # Import Modules
 
-To show a text, we need to instantiate `TextField` class. Suppose you have installed *pylash*, create a `hello_world.py` file. If you have not installed *pylash*, please refer to related instructions in [Overview](../Overview-of-Pylash). Then type the code below into the 'hello_world.py' file to import essential modules:
+To show a text, we need to instantiate `TextField` class. Suppose you have installed *pylash*, create a 'hello_world.py' file. If you have not installed *pylash*, please refer to related instructions in [Overview](../Overview-of-Pylash). Then type the code below into the 'hello_world.py' file to import essential modules:
 
 ```python
 from pylash.core import init, addChild
