@@ -1,6 +1,6 @@
 # Import Modules
 
-To show a text, we need to instantiate `TextField` class. Suppose you have installed *pylash*, create a 'hello_world.py' file. If you have not installed *pylash*, please refer to related instructions in [Overview](Overview-of-Pylash). Then type the code below into the 'hello_world.py' file to import essential modules:
+To show a text, we need to instantiate `TextField` class. Suppose you have installed *pylash*, create a 'hello_world.py' file. If you have not installed *pylash*, please refer to related instructions in [Overview](Overview-of-Pylash). Then type the code below into the 'hello_world.py' file in order to import essential modules:
 
 ```python
 from pylash.core import init, addChild
@@ -23,11 +23,11 @@ txt.x = 50
 txt.y = 100
 # set size
 txt.size = 50
-# add text field into display list
+# add text field into the global display list
 addChild(txt)
 ```
 
-Notice `addChild` function, this is a function designed for putting a display object into display list such that the added object can be displayed.
+Notice `addChild` function, this is a function designed for appending a display object into the global display list such that the added object can be displayed.
 
 
 # Initialize the Window
@@ -61,7 +61,7 @@ def main():
 	txt.y = 100
 	# set size
 	txt.size = 50
-	# add text field into display list
+	# add text field into the global display list
 	addChild(txt)
 
 # parameters: refreshing speed, window title, window width, window height, callback
