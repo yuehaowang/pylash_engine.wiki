@@ -1,6 +1,6 @@
 # Import Modules
 
-To show a text, we need to instantiate `TextField` class. Suppose you have installed *pylash*, create a 'hello_world.py' file. If you have not installed *pylash*, please refer to related instructions in [Overview](../Overview-of-Pylash). Then type the code below into the 'hello_world.py' file to import essential modules:
+To show a text, we need to instantiate `TextField` class. Suppose you have installed *pylash*, create a 'hello_world.py' file. If you have not installed *pylash*, please refer to related instructions in [Overview](Overview-of-Pylash). Then type the code below into the 'hello_world.py' file to import essential modules:
 
 ```python
 from pylash.core import init, addChild
@@ -32,7 +32,7 @@ Notice `addChild` function, this is a function designed for putting a display ob
 
 # Initialize the Window
 
-If you run the given code, nothing will be displayed. Instead, you need to initialize a window via using `init` function:
+In addition to the code above, you need to initialize a window via using `init` function. Without a game window, nothing will be displayed:
 
 ```python
 # parameters: refreshing speed, window title, window width, window height, callback
@@ -70,4 +70,4 @@ init(30, "Hello World", 800, 600, main)
 
 **Result:**
 
-![Image 1](http://images.cnblogs.com/cnblogs_com/yorhom/731449/o_demo_of_hello_world.png)
+![Image 1](images/hello_world.png)

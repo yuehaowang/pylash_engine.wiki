@@ -1,8 +1,8 @@
-# How to Create Vector Graphics
+# Create Vector Graphics
 
-In some situations, we need to draw a circle or rectangle in the game. It's not necessary to use `Bitmap`. In `pylash`, `Graphics` class is suitable for drawing them. `Graphics` object has a `list` object containing drawing commands, so it can save the vector graphics and draw them.
+Vector graphics are also very common and utility game display elements, in addition to texts and images. In some scenarios, we need to draw circles and rectangles in the game. The `Graphics` class is designed for these drawing purposes. A `Graphics` object has a `list` object storing drawing commands. During repainting of the game window, each drawing command will be executed and then vector graphics will be displayed.
 
-To use it, use the `graphics` property of `Sprite` or `Shape` objects. There is an example:
+The `graphics` properties of `Sprite` and `Shape` objects are `Graphics` objects instantiated with the creation of `Sprite` or `Shape` objects. A feasible approach to drawing vector graphics on a `Sprite` or `Shape` object is to utilize this property. Here is an example:
 
 ```python
 layer = Sprite()
@@ -13,16 +13,14 @@ layer.graphics.endFill()
 addChild(layer)
 ```
 
-As the example shows, first you need to create a `Sprite` object, then use `graphics` property that is a `Graphics` object to add drawing command.
-
-The first drawing command is `beginFill` method, which tell the `Graphics` object to be ready. The method can accept some paramters which is about the background color, they are:
+The first drawing command is `beginFill`, which tells the `Graphics` object to begin drawing. The `beginFill` method receives two paramters, which describe the filling color of the drawing shapes:
 
 | Name  | Default Value | Description          |
 | ----- | ------------- | -------------------- |
 | color | transparent   | the background color |
 | alpha | 1             | the alpha of color   |
 
-The second command: `lineStyle` method, is to set the style of border and accept parameters as well, here is table of the first three parameters:
+The second command `lineStyle` sets styles of the shape border. The first three parameters of `lineStyle` are:
 
 | Name      | Default Value | Description           |
 | --------- | ------------- | --------------------- |
@@ -30,22 +28,22 @@ The second command: `lineStyle` method, is to set the style of border and accept
 | color     | black         | the line color        |
 | alpha     | 1             | the alpha of color    |
 
-The third command is `drawRect` method. It can tell `Graphics` object to draw a rectangle. Parameters are: start x, start y, width, height.
+The third command is `drawRect`. It tells the `Graphics` object to draw a rectangle path. Parameters are `start x, start y, width, height`.
 
-The last command: `endFill` method, which means having used all drawing commands that I want to use this time and attempting to save and show the graphics.
+The last command `endFill` tells the `Graphics` object to execute all drawing commands with styles set by `beginFill` and `lineStyle`.
 
 See the result of the code above:
 
-![Image 1](http://images.cnblogs.com/cnblogs_com/yorhom/731449/o_demo_of_graphics1.png)
+![Graphics Rectangle](images/graphics_rectangle.png)
 
 
-# Draw More Shapes
+# More Shapes
 
 Run the code:
 
 ```python
-from pylash.utils import init, addChild
-from pylash.display import Sprite, Graphics
+from pylash.core import init, addChild
+from pylash.display import Sprite
 
 def main():
 	layer = Sprite()
@@ -111,6 +109,6 @@ def main():
 init(1000 / 60, "Graphics demo", 700, 600, main)
 ```
 
-You may see 3 rectangles, 3 circles and 3 triangles showing in the window:
+You will see 3 rectangles, 3 circles and 3 triangles displayed on the window:
 
-![Image 2](http://images.cnblogs.com/cnblogs_com/yorhom/731449/o_demo_of_graphics2.png)
+![More Shapes](images/graphics_more_shapes.png)

@@ -1,9 +1,9 @@
-Some tutorials about `pylash` may be found here.
+Tutorials on basic usage of *pylash* can be found here. You can also refer to [demo](https://github.com/yuehaowang/pylash_engine/tree/master/demo) and [examples](https://github.com/yuehaowang/pylash_engine/tree/master/examples).
 
 ## Get Started
 
-- [Overview of Pylash](https://github.com/yuehaowang/pylash_engine/wiki/Overview-of-Pylash)
-- [A Simple Program: Hello World](https://github.com/yuehaowang/pylash_engine/wiki/A-Simple-Program:-Hello-World)
-- [Load and Display An Image](https://github.com/yuehaowang/pylash_engine/wiki/Load-and-Display-An-Image)
-- [Sprite and Mouse Event](https://github.com/yuehaowang/pylash_engine/wiki/Sprite-and-Mouse-Event)
-- [Create Vector Graphics](https://github.com/yuehaowang/pylash_engine/wiki/Create-Vector-Graphics)
+- [Overview of Pylash](Overview-of-Pylash)
+- [A Simple Program: Hello World](Let's-Hello-World)
+- [Load and Display An Image](Load-and-Display-An-Image)
+- [Sprite and Mouse Event](Sprite-and-Mouse-Event)
+- [Create Vector Graphics](Create-Vector-Graphics)

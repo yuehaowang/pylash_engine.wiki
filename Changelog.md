@@ -6,7 +6,7 @@
 
 1. Added `Sprite.hitTestObject` method to test collision with other objects.
 2. Added `Sprite.addShape` method to add a shape to `Sprite` objects for testing collision.
-3. Added 'run.py', which is tool to run demo and examples. Try command `python run.py examples.example_name` to run an example while try command `python run.py demo.demo_name` to run a demo.
+3. Added 'run.py', which is tool to run demo and examples. Type command `python run.py examples.example_name` to run examples, and type command `python run.py demo.demo_name` to run demo.
 4. Added more demo. Check them in 'demo/' directory.
 
 ### version 1.4.2

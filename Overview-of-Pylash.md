@@ -56,4 +56,4 @@ Run the *Python* file. If a window with a "Hello World" text shows up, you have 
 - **ui:** A module with some simple and common widgets.
 - **transitions:** Provides some classes and functions for creating tween animation.
 - **geom:** Provides some classes about geometry, such as `Point` and `Rectangle`.
-- **media:** This module is intended for providing multimedia interfaces, e.g. display videos, play sounds.
+- **media:** This module is intended for providing multimedia interfaces.
