@@ -3,7 +3,7 @@ Tutorials on basic usage of *pylash* can be found here. You can also refer to [d
 ## Get Started
 
 - [Overview of Pylash](Overview-of-Pylash)
-- [A Simple Program: Hello World](Let's-Hello-World)
+- [Let's Hello World](Let's-Hello-World)
 - [Load and Display An Image](Load-and-Display-An-Image)
 - [Sprite and Mouse Event](Sprite-and-Mouse-Event)
 - [Create Vector Graphics](Create-Vector-Graphics)
