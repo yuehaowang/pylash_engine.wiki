@@ -7,3 +7,4 @@ Tutorials on basic usage of *pylash* can be found here. You can also refer to [d
 - [Load and Display An Image](Load-and-Display-An-Image)
 - [Sprite and Mouse Event](Sprite-and-Mouse-Event)
 - [Create Vector Graphics](Create-Vector-Graphics)
+
